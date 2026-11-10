@@ -19,9 +19,7 @@ Le mod ne possède pas de fichier de configuration dans le dossier `config/`. La
 ### 1. Emplacement du fichier
 
 Dans votre Resource Pack, créez un fichier JSON à l'emplacement suivant :
-`assets/<namespace>/hollow_blocks.json`
-
-*(Exemple : `assets/minecraft/hollow_blocks.json` ou `assets/mon_modpack/hollow_blocks.json`)*
+`assets/hollowblocks/hollow_blocks.json`
 
 ### 2. Structure du fichier JSON
 
